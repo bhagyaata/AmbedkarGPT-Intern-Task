@@ -1,0 +1,8 @@
+langchain>=0.0.300
+chromadb>=0.3.28
+sentence-transformers>=2.2.2
+transformers>=4.30.0
+huggingface-hub>=0.14.1
+ollama>=0.1.0
+tqdm
+python-dotenv
